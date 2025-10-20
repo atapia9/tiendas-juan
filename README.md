@@ -15,7 +15,7 @@ Este repositorio contiene un **paquete listo para GitHub Pages** con:
 
 ## Abrir en Colab
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/atapia9/alura/tiendas-juan-webpkg/notebooks/InformeTiendasAlura.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/atapia9/tiendas-juan/blob/main/notebooks/InformeTiendasAlura.ipynb)
 
 > Cambia `USUARIO/REPO` por tu usuario y nombre de repositorio.
 
