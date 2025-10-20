@@ -1,4 +1,3 @@
-
 :root{
   --bg:#0b1220;
   --card:#111a2e;
@@ -16,6 +15,9 @@ body{
 .brand{display:flex;align-items:center;gap:12px}
 .brand h1{font-size:1.25rem;margin:0}
 .badges a{display:inline-block;margin-right:8px}
+.badges{display:flex;align-items:center;gap:8px}
+.badges h3{margin:0;font-size:0.95rem;color:var(--muted);font-weight:600}
+.badges img{height:30px;display:block}
 .card{
   background:var(--card);
   border:1px solid rgba(255,255,255,.06);
@@ -23,6 +25,13 @@ body{
   box-shadow:0 10px 30px rgba(0,0,0,.35);
 }
 .card h2{margin:0 0 12px 0; font-size:1.1rem}
+.card pre.small.muted{
+  background:rgba(255,255,255,0.03);
+  border:1px solid rgba(255,255,255,0.04);
+  padding:14px;border-radius:12px;overflow:auto;margin-top:12px;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+  line-height:1.45;color:var(--muted)
+}
 .grid{display:grid;grid-template-columns:repeat(12,1fr); gap:16px}
 .full{grid-column:1 / -1}
 .half{grid-column:span 6}
@@ -35,4 +44,8 @@ body{
 hr{border:0;border-top:1px solid rgba(255,255,255,.1);margin:24px 0}
 @media (max-width:900px){
   .half,.third{grid-column:1 / -1}
+}
+@media (max-width:480px){
+  .badges img{height:26px}
+  .badges h3{font-size:0.9rem}
 }
